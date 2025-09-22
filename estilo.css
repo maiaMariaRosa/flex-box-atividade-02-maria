@@ -19,7 +19,7 @@
 
 .container2 {
     display: flex;
-    flex-direction: row-reverse;
+    justify-content:right;
 }
 
 .container3 {
@@ -27,7 +27,6 @@
     justify-items: flex-start;
     align-items: flex-start;
     justify-content: center;
-    
 }
 
 .container4 {
@@ -44,6 +43,16 @@
     display: flex;
     justify-content: space-evenly;
     
+}
+.containerB {
+    display: flex;
+    align-items: row-reverse;
+    flex-direction: column-reverse
+}
+.containerDesafio {
+    display: flex;
+    justify-content: left;
+    flex-direction: row-reverse;
 }
 
 .box1 {
